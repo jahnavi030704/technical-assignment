@@ -1,0 +1,1 @@
+SELECT COUNT(DISTINCT species) AS acacia_plant_types FROM taxonomy WHERE species LIKE 'Acacia %';yes

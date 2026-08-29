@@ -1,0 +1,1 @@
+SELECT t.species AS wheat_type, r.length AS dna_sequence_length FROM rfamseq AS r JOIN taxonomy AS t ON r.ncbi_id = t.ncbi_id WHERE LOWER(t.species) LIKE '%wheat%' ORDER BY r.length DESC LIMIT 1;
